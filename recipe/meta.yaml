@@ -38,7 +38,7 @@ source:
     - 0012-qtwebkit-fix-build-gcc14.patch
 
 build:
-  number: 21
+  number: 22
   skip: true  # [linux and ppc64le]
   run_exports:
     - qtwebkit
