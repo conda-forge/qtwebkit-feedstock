@@ -1,0 +1,10 @@
+--- Source/ThirdParty/woff2/include/woff2/output.h.orig	2026-12-09 13:33:40.899993501 +1000
++++ Source/ThirdParty/woff2/include/woff2/output.h	2026-12-09 13:33:48.289818412 +1000
+@@ -13,6 +13,7 @@
+ #include <cstring>
+ #include <memory>
+ #include <string>
++#include <inttypes.h>
+ 
+ namespace woff2 {
+ 

@@ -36,6 +36,7 @@ source:
     - 0011-no-random_shuffle-CXX17.patch
     # https://src.fedoraproject.org/rpms/qt5-qtwebkit/raw/rawhide/f/qtwebkit-fix-build-gcc14.patch
     - 0012-qtwebkit-fix-build-gcc14.patch
+    - 0013-woff2-inttypes.patch
 
 build:
   number: 22
