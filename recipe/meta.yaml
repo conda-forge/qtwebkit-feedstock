@@ -39,7 +39,7 @@ source:
     - 0013-woff2-inttypes.patch
 
 build:
-  number: 22
+  number: 23
   skip: true  # [linux and ppc64le]
   run_exports:
     - qtwebkit
